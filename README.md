@@ -10,12 +10,12 @@ DMMS is a web-based marketplace where sellers list products, buyers search, orde
 
 | Folder / file | Description |
 |---|---|
-| `docs/DMMS_Project_Report.pdf` | PBL project documentation (report) |
-| `docs/DMMS_Presentation.pptx` | Project presentation (PPT) |
-| `src/models.py` | Database models (10 tables from the report) |
-| `src/app.py` | Flask REST API code snippets: auth, catalog, orders, payment, delivery, reviews |
-| `src/requirements.txt` | Python dependencies |
-| `api/API.md` | API reference (endpoints, roles, examples) |
+| `DMMS_Project_Report.pdf` | PBL project documentation (report) |
+| `DMMS_Presentation.pptx` | Project presentation (PPT) |
+| `models.py` | Database models (10 tables from the report) |
+| `app.py` | Flask REST API code snippets: auth, catalog, orders, payment, delivery, reviews |
+| `requirements.txt` | Python dependencies |
+| `API.md` | API reference (endpoints, roles, examples) |
 
 ## Tech stack
 Frontend: HTML, CSS, JavaScript / React | Backend: Python Flask | Database: MySQL / PostgreSQL (SQLite for demo) | Auth: JWT + role-based access control | Payments: Razorpay / Stripe | Version control: Git / GitHub
@@ -25,7 +25,6 @@ User registration and authentication, seller management, product catalog, cart a
 
 ## Run the code snippets
 ```bash
-cd src
 pip install -r requirements.txt
 python app.py
 ```
